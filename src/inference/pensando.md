@@ -1,0 +1,1 @@
+acá tenés que pensar a hacer, o pensar a pensar la máquina que pensando logre pensar como vos querés que piense.
